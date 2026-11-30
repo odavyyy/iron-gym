@@ -1,0 +1,223 @@
+{
+  "title": "Escolha o mundo visual",
+  "question": "O sorteio atribuiu 'A Dobra Deliberada'. Mantenha, pegue uma alternativa ou re-ride.",
+  "options": [
+    {
+      "id": "assigned",
+      "kind": "assigned",
+      "label": "A Dobra Deliberada",
+      "kicker": "O SORTEIO",
+      "lineage": "orizuru crane sequence — 32 dobras deliberadas de um quadrado vermelho",
+      "thesis": "A academia como uma única folha de washi vermelho que se dobra em 32 sessões de 40 min até virar um tsuru em pé — o corpo capaz.",
+      "palette": [
+        "#d71f2b",
+        "#f5f3f1",
+        "#1a1a1a",
+        "#ffd700"
+      ],
+      "materials": [
+        "washi vermelho com fibra kozo visível",
+        "linhas de dobra em branco-desbotado",
+        "ponto dourado marcando a dobra ativa",
+        "tinta sumi preta para anotações"
+      ],
+      "viewport": "Uma folha quadrada vermelha — dobra 1 de 32 destacada — equipamentos Cimerian/Lion como linhas de dobra estruturais — botão 'Agendar Visita' como o puxar final que abre as asas.",
+      "risk": "Pode ler 'artesanato de papel' se a tipografia for tímida; a academia precisa pesar aço, não só papel.",
+      "raised": [
+        {
+          "from": "challenger-microfiche",
+          "raise": "A página É o chão da academia — uma superfície contínua onde equipamentos, clima e tempo coexistem sem molduras."
+        },
+        {
+          "from": "challenger-deep-dive",
+          "raise": "A progressão do treino sincroniza equipamento, intensidade e recuperação em um único scrub — como o perfil de profundidade do mergulho."
+        },
+        {
+          "from": "challenger-night-flight",
+          "raise": "Desvio de forma e tendências de progresso aparecem em tempo real — não só o estado final."
+        }
+      ],
+      "comp": ".impeccable/mocks/decision/assigned.webp",
+      "hero": "https://impeccable.style/worlds/cards/paper-folds-pleats-deployable-orizuru-crane-sequence-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/paper-folds-pleats-deployable-orizuru-crane-sequence.webp"
+    },
+    {
+      "id": "challenger-calendar",
+      "kind": "challenger",
+      "catalogId": "vernacular-ephemera-calendar-pinup-pad",
+      "label": "Calendário Pin-up de Gráfica",
+      "verdict": "declined",
+      "lineage": "handbills psicodélicos Fillmore 1966-71",
+      "thesis": "O cartaz de show que trata cada treino como uma noite única — a placa pintada acima, o bloco destacável abaixo.",
+      "palette": [
+        "#e8452c",
+        "#f5d64c",
+        "#1b2a52",
+        "#f3ead8"
+      ],
+      "materials": [
+        "letterpress",
+        "tinta split-fountain"
+      ],
+      "viewport": "Um cartaz full-bleed datado com o nome do produto em display distorcido.",
+      "case": "Funde mal: moradores de Naviraí não se identificam com estética de show dos anos 60; o bloco destacável força o treino no formato 'ingresso'.",
+      "kept": "Compromisso ambiental total — o cartaz possui seu viewport inteiro como uma folha impressa contínua.",
+      "risk": "Lê-se nostálgico quando a tipografia é definida timidamente.",
+      "hero": "https://impeccable.style/worlds/cards/vernacular-ephemera-calendar-pinup-pad-hero.webp"
+    },
+    {
+      "id": "challenger-teletext",
+      "kind": "challenger",
+      "catalogId": "digital-design-canon-teletext-weather-mosaic",
+      "label": "Serviço Teletext",
+      "verdict": "declined",
+      "lineage": "revistas teletext de broadcast",
+      "thesis": "O catálogo como índice de broadcast: páginas, não seções.",
+      "palette": [
+        "#0000c0",
+        "#ffff00",
+        "#00c000",
+        "#ffffff"
+      ],
+      "materials": [
+        "mosaico de blocos",
+        "brilho de fósforo"
+      ],
+      "viewport": "Página índice P100, treinos como linhas numeradas.",
+      "case": "Funde mal: teletext é referência tech obscura para o público local; páginas numeradas não mapeam experiência de academia.",
+      "kept": "",
+      "risk": "Lê-se retro-novidade quando a grade não é estrita.",
+      "hero": "https://impeccable.style/worlds/cards/digital-design-canon-teletext-weather-mosaic-hero.webp"
+    },
+    {
+      "id": "challenger-deep-dive",
+      "kind": "challenger",
+      "catalogId": "rivers-tides-ocean-depths-mesophotic-deep-dive",
+      "label": "Mergulho Mesofótico",
+      "verdict": "competitive",
+      "lineage": "profundezas oceânicas — jardim mesofótico",
+      "thesis": "A academia como mergulho técnico — superfície (zona de conforto), termoclina (o difícil), jardim mesofótico (resultados).",
+      "palette": [
+        "#0a1628",
+        "#ffffff",
+        "#00ffff",
+        "#d71f2b"
+      ],
+      "materials": [
+        "azul abissal por estágio",
+        "neve marinha branca-giz",
+        "banda ciano termoclina"
+      ],
+      "viewport": "Perfil de profundidade vertical — 40 min como perfil de mergulho — equipamentos como pontos de observação fixos.",
+      "case": "Funde bem: progressão estruturada mapeia para perfil de profundidade; perde em identificação — metáfora de mergulho profundo pode intimidar iniciante.",
+      "kept": "Scrub sincronizado profundidade-tempo muda luz, cor, espécies juntas — progressão do treino sincroniza equipamento, intensidade, recuperação em uma visão.",
+      "risk": "Intimida iniciante; academia climatizada ≠ oceano.",
+      "comp": ".impeccable/mocks/decision/challenger-deep-dive.webp",
+      "hero": "https://impeccable.style/worlds/cards/rivers-tides-ocean-depths-mesophotic-deep-dive-hero.webp"
+    },
+    {
+      "id": "challenger-night-flight",
+      "kind": "challenger",
+      "catalogId": "signals-instruments-night-flight-six-pack",
+      "label": "Painel de Voo Noturno",
+      "verdict": "declined",
+      "lineage": "instrumentos de voo noturno — six-pack",
+      "thesis": "A academia como painel de instrumentos — seis mostradores (força, resistência, mobilidade...), ritual de cross-check.",
+      "palette": [
+        "#0a0a0a",
+        "#ffffff",
+        "#7fff00",
+        "#ff4444"
+      ],
+      "materials": [
+        "painel preto fosco",
+        "marcações brancas luminosas",
+        "agulhas verde-rádio",
+        "lâmpadas âmbar/vermelho"
+      ],
+      "viewport": "Constelação fixa de 6 instrumentos — cada um dona de uma verdade — olhar praticado varre em cross-check silencioso.",
+      "case": "Funde mal: metáfora de piloto/instrumento é para experts, não iniciantes; 'ritual de cross-check' pressupõe usuário treinado.",
+      "kept": "Desvios inclinam agulhas antes dos alarmes; todo mostrador mostra tendência além do valor — feedback de forma e tendências de progresso em tempo real.",
+      "risk": "Lê-se 'painel de controle' quando a grade não amortece.",
+      "hero": "https://impeccable.style/worlds/cards/signals-instruments-night-flight-six-pack-hero.webp"
+    },
+    {
+      "id": "challenger-ascii",
+      "kind": "challenger",
+      "catalogId": "medium-native-ascii-live-scene-render",
+      "label": "Cena ASCII ao Vivo",
+      "verdict": "declined",
+      "lineage": "render nativo ASCII — densidade de glifos como luz",
+      "thesis": "A academia renderizada em caracteres — equipamentos em ASCII, corpo como densidade.",
+      "palette": [
+        "#00ff00",
+        "#000000"
+      ],
+      "materials": [
+        "tinta fósforo única",
+        "rampa de luminância por densidade de glifo"
+      ],
+      "viewport": "Grade monoespaçada estrita — rampa de luminância como escala tipográfica — legendas vivendo na mesma grade.",
+      "case": "Funde mal: demasiado abstrato/tech para academia local; densidade de glifo não comunica valor de academia.",
+      "kept": "",
+      "risk": "Lê-se 'demo técnica' quando o objeto não é texto.",
+      "hero": "https://impeccable.style/worlds/cards/medium-native-ascii-live-scene-render-hero.webp"
+    },
+    {
+      "id": "challenger-orizuru",
+      "kind": "challenger",
+      "catalogId": "paper-folds-pleats-deployable-orizuru-crane-sequence",
+      "label": "Sequência Orizuru Tsuru",
+      "verdict": "wins",
+      "lineage": "dobras de papel — tsuru deployável — sequência de 32 passos",
+      "thesis": "Um quadrado de washi vermelho virando tsuru através de 32 dobras deliberadas — uma folha incortada passando de geometria plana a bico, asas, corpo oco, silhueta em pé equilibrada.",
+      "palette": [
+        "#d71f2b",
+        "#f5f3f1",
+        "#1a1a1a",
+        "#ffd700"
+      ],
+      "materials": [
+        "washi vermelho com fibra kozo visível",
+        "linhas de dobra em branco-desbotado",
+        "ponto dourado marcando o passo ativo",
+        "tinta sumi preta"
+      ],
+      "viewport": "Quadrado vermelho fecha em losango pequeno, abre em pássaro de pescoço longo, puxar final abre duas asas crocantes que ainda carregam cada dobra anterior.",
+      "case": "VENCE nos dois eixos: 'começar plano, virar algo através de dobras deliberadas' ressoa com quem nunca treinou; treino de 40 min = uma dobra, padrão de dobras = plano de treino, tsuru espacial = corpo capaz. A dobra deliberada É o protocolo de 40 min.",
+      "risk": "Pode ler 'origami decorativo' se a fibra do papel e o peso do aço não coexistirem.",
+      "comp": ".impeccable/mocks/decision/challenger-orizuru.webp",
+      "hero": "https://impeccable.style/worlds/cards/paper-folds-pleats-deployable-orizuru-crane-sequence-hero.webp",
+      "board": "https://impeccable.style/worlds/cards/paper-folds-pleats-deployable-orizuru-crane-sequence.webp"
+    }
+  ],
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "buildPath": {
+    "value": "comp",
+    "toggle": true
+  },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "O padrão da categoria",
+    "thesis": "O que esta categoria lança, executado impecavelmente.",
+    "palette": [
+      "#ffffff",
+      "#111827",
+      "#d71f2b"
+    ],
+    "materials": [
+      "grade limpa",
+      "fotografia de equipamento"
+    ],
+    "viewport": "O arranjo que o visitante espera, no craft máximo.",
+    "risk": "Indistinguível da concorrência por design.",
+    "comp": ".impeccable/mocks/decision/canon.webp"
+  },
+  "steer": true
+}
